@@ -1,28 +1,21 @@
-# Dokumentation für SMS und Voice-Agenten in ActiveWorkflow
-
 ActiveWorkflow ist eine Automatisierungsplattform auf der verschiedene Agenten in einem
 Workflow kombiniert werden.
 
 In dieser Dokumentation für unsere ActiveWorkflow Agenten finden Sie Informationen zum
 SMS-Agenten und zum Voice-Agenten von sms77.io
 
-## ActiveWorkflow SMS-Agent
-
-Zum SMS Agenten auf <a href='https://github.com/sms77io/active-workflow-sms'
-target='_blank' rel='noopener'>GitHub</a>.
-
-### Funktion
+## Funktion
 
 Mit dem SMS-Agenten können Sie einen automatisierten SMS-Versand in Ihren Workflow
 einbinden.
 
-#### Installation
+### Installation
 
 Detaillierten Installationsanweisungen finden Sie
 im <a href='https://github.com/sms77io/active-workflow-sms/blob/master/README.md' target='_blank' rel='noopener'>
 SMS-Agent-Repository</a>.
 
-##### Einstellungsmöglichkeiten
+#### Einstellungsmöglichkeiten
 
 <dl>
     <dt>apiKey</dt>
