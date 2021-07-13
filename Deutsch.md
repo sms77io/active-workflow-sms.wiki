@@ -1,25 +1,13 @@
+# Dokumentation für SMS und Voice-Agenten in ActiveWorkflow
 
+ActiveWorkflow ist eine Automatisierungsplattform auf der verschiedene Agenten in einem Workflow kombiniert werden.
 
-<h2>Dokumentation für SMS und Voice-Agenten in ActiveWorkflow</h2>
-<p>
-    ActiveWorkflow ist eine Automatisierungsplattform auf der verschiedene Agenten in
-    einem Workflow kombiniert werden.
-</p>
-<p>
-    In dieser Dokumentation für unsere ActiveWorkflow Agenten finden Sie Informationen zum
-    SMS-Agenten und zum Voice-Agenten von sms77.io
-</p>
+In dieser Dokumentation für unsere ActiveWorkflow Agenten finden Sie Informationen zum SMS-Agenten und zum Voice-Agenten von sms77.io
 
-<h3>ActiveWorkflow SMS-Agent</h3>
-<p>Zum SMS Agenten auf <a href='https://github.com/sms77io/active-workflow-sms'
-                          target='_blank' rel='noopener'
->GitHub</a>.</p>
+## Funktion
+Mit dem SMS-Agenten können Sie einen automatisierten SMS-Versand in Ihren Workflow einbinden.
 
-<h4>Funktion</h4>
-<p>Mit dem SMS-Agenten können Sie einen automatisierten SMS-Versand in Ihren Workflow
-    einbinden.</p>
-
-<h4>Installation</h4>
+### Installation
 <p>Detaillierten Installationsanweisungen finden Sie im <a
         href='https://github.com/sms77io/active-workflow-sms/blob/master/README.md'
         target='_blank' rel='noopener'>SMS-Agent-Repository</a>.</p>
@@ -29,7 +17,7 @@
     <dt>apiKey</dt>
     <dd>
         Ihr API-Schlüssel von sms77.io. Die Option kann auch als Umgebungsvariable
-        SMS77_API_KEY definiert werden – <b>erforderlich</b>.
+        SMS77_API_KEY definiert werden – <b>**erforderlich**</b>.
     </dd>
 
     <dt>debug</dt>
@@ -120,52 +108,5 @@
     </dd>
 </dl>
 
-<h3>ActiveWorkflow Voice-Agent</h3>
-<p>
-    Sie finden unseren Voice-Agenten auf <a
-        href='https://github.com/sms77io/active-workflow-voice' target='_blank'
-        rel='noopener'
->GitHub</a>.
-</p>
-
-<h4>Funktion</h4>
-<p>
-    Mit dem Voice-Agenten fügen Sie Ihrem Workflow den Versand einer Textnachricht hinzu,
-    die den Empfängern als Anruf zugestellt und vorgelesen wird.
-</p>
-
-<h4>Installation</h4>
-<p>
-    Detaillierte Installationsanweisungen finden Sie im <a
-        href='https://github.com/sms77io/active-workflow-voice/blob/master/README.md'
-        target='_blank' rel='noopener'>Voice-Agent-Repository</a>.
-</p>
-
-<h4>Einstellungsmöglichkeiten</h4>
-<dl>
-    <dt>from</dt>
-    <dd>Absenderkennung: Nur verifizierte Absenderkennungen, eine Ihrer virtuellen <a
-            href='https://www.sms77.io/de/produkte/sms-empfang/'>Inboundnummern</a> oder
-        eine unserer geteilten virtuellen Rufnummern verwenden – <b>optional</b>.
-    </dd>
-
-    <dt>to</dt>
-    <dd> Empfängernummer, möglich sind Nummern und Adressbucheinträge (nur Kontakte, keine
-        Gruppen). Derzeit nur ein Empfänger je Aufruf möglich – <b>erforderlich</b>.
-    </dd>
-
-    <dt>text</dt>
-    <dd>Textnachricht, die vorgelesen werden soll oder XML-Daten, nicht mehr als 10.000
-        Zeichen – <b>erforderlich</b>.
-    </dd>
-
-    <dt>xml</dt>
-    <dd>
-        Gibt an, ob die Variable <code>text</code> reiner Text ist, der vorgelesen werden soll,
-        oder ein XML-Format ist – <b>optional (true/false)</b>.
-    </dd>
-</dl>
-
-<h3 id='support'>Support</h3>
-<p>Brauchen Sie Hilfe bei der Installation oder Nutzung unserer ActiveWorkflow-Agenten? <a
-        href='mailto:support@sms77.io'>Kontaktieren Sie uns</a>!</p>
+### Support
+Brauchen Sie Hilfe bei der Installation oder Nutzung unserer ActiveWorkflow-Agenten? <a href='mailto:support@sms77.io'>Kontaktieren Sie uns</a>!<
